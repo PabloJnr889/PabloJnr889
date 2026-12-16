@@ -46,16 +46,21 @@ I work on data and machine-learning projects, from exploratory analysis and pred
 ![pandas](https://img.shields.io/badge/pandas-26124b?style=for-the-badge&logo=pandas&logoColor=f5d0fe)
 ![NumPy](https://img.shields.io/badge/NumPy-26124b?style=for-the-badge&logo=numpy&logoColor=67e8f9)
 ![SQLite](https://img.shields.io/badge/SQLite-26124b?style=for-the-badge&logo=sqlite&logoColor=c084fc)
+![MySQL](https://img.shields.io/badge/MySQL-26124b?style=for-the-badge&logo=mysql&logoColor=67e8f9)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-26124b?style=for-the-badge&logo=sqlalchemy&logoColor=f472b6)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-26124b?style=for-the-badge&logo=googlesheets&logoColor=4ade80)
+![MS Excel](https://img.shields.io/badge/MS%20Excel-26124b?style=for-the-badge)
+![Apache Pig](https://img.shields.io/badge/Apache%20Pig-26124b?style=for-the-badge)
 
 <br />
 
 **Machine Learning, Visualization & Simulation**
 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-3b1670?style=for-the-badge&logo=scikitlearn&logoColor=f5d0fe)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-3b1670?style=for-the-badge&logo=tensorflow&logoColor=f472b6)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3b1670?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-3b1670?style=for-the-badge)
+![MS Power BI](https://img.shields.io/badge/MS%20Power%20BI-3b1670?style=for-the-badge)
 ![MATLAB Simulink](https://img.shields.io/badge/MATLAB%20Simulink-3b1670?style=for-the-badge)
 
 <br />
@@ -69,6 +74,7 @@ I work on data and machine-learning projects, from exploratory analysis and pred
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-4c1d95?style=for-the-badge)
 ![Streamlit](https://img.shields.io/badge/Streamlit-5b21b6?style=for-the-badge&logo=streamlit&logoColor=f472b6)
 ![FastAPI](https://img.shields.io/badge/FastAPI-5b21b6?style=for-the-badge&logo=fastapi&logoColor=67e8f9)
+![Godot](https://img.shields.io/badge/Godot-5b21b6?style=for-the-badge&logo=godotengine&logoColor=c084fc)
 
 </div>
 
